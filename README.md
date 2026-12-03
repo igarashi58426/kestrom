@@ -1,3 +1,25 @@
+# About this repository (English)
+
+This repository is a fork of Kestrom, with the addition of `tools/extracting-chinese`.
+No changes have been made to the original Kestrom codebase.
+It was created to facilitate the editing of the `Qwen3.8-Flash-Next-GSQ-RCO-GGUF` model, which is used in `strata`.
+It overwrites the rows corresponding to a specified list of 25,451 IDs in the model's output layer with the byte data of an unused token, `[PAD248077]` (token_type 5).
+The purpose of this tool is to bias the output distribution, thereby improving the quality of generated text in languages such as Japanese.
+For instructions on how to use `extracting-chinese`, please refer to `tools/extracting-chinese/README.md`.
+
+Target model repository: https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF
+
+# このリポジトリについて(日本語)
+
+このリポジトリはKestromからフォークして `tools/extracting-chinese` を追加したものになる。
+そのため、上流のKestromのコードには一切変更を加えていない。
+モチベーションとして、`strata` で用いられるモデル `Qwen3.8-Flash-Next-GSQ-RCO-GGUF` を編集するために作成された。
+モデルの出力層からリストした 25,451 ID の行を未使用トークン [PAD248077]（token_type 5）の行バイトで上書きする。
+これにより、出力分布を偏らせ、日本語等の品質を上げる目的のツールである。
+`extracting-chinese` の利用方法は `tools/extracting-chinese/README.md` を参照。
+
+対象モデルのリポジトリ: https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF
+
 # Kestrom
 
 **Edit a language model inside a range, and let anyone check, byte for byte, what changed and what did not.**
